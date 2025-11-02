@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ali - Portfolio — Designer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/icon.png">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav>
+        <div class="brand">Ali-Portifolio</div>
+        <div class="links">
+          <a href="#welcome">Home</a>
+          <a href="#tools">Toolbox</a>
+          <a href="#canvas">My Canvas</a>
+          <a href="#connect">Let’s Connect</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="welcome" class="hero section" aria-label="Welcome">
+        <div>
+          <h1>Design speaks louder than words.</h1>
+          <p>I'm Ali Saeed, a graphic designer who explores color, type, and imagery to tell simple visual stories. This
+            small portfolio shows selected works and tools I use.</p>
+        </div>
+        <div>
+          <div class="profile">
+            <img src="images/profile.png" alt="Profile "
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+        </div>
+      </section>
+      <section id="tools" class="section">
+        <h2>Creative Toolbox</h2>
+        <p style="color:var(--muted);max-width:740px;">Tools I use for mockups, logos, and layouts. Icons are
+          placeholders — replace them with your own later.</p>
+        <div class="toolbox-grid">
+          <div class="tool">
+            <img src="images/tool_photoshop.png" alt="">
+            <div>Photoshop</div>
+          </div>
+          <div class="tool"><img src="images/tool_illustrator.png" alt="">
+            <div>Illustrator</div>
+          </div>
+          <div class="tool"><img src="images/tool_figma.png" alt="">
+            <div>Figma</div>
+          </div>
+          <div class="tool"><img src="images/tool_canva.png" alt="">
+            <div>Canva</div>
+          </div>
+        </div>
+      </section>
+      <section id="canvas" class="section">
+        <h2>My Canvas</h2>
+        <p style="color:var(--muted);max-width:740px;">A quick gallery of concepts and practice pieces. Swipe
+          horizontally to explore.</p>
+        <div class="gallery" aria-label="Project gallery">
+          <figure>
+            <img src="images/project1.png" alt="">
+            <figcaption>Poster Design</figcaption>
+          </figure>
+          <figure><img src="images/project2.png" alt="">
+            <figcaption>Logo Concept</figcaption>
+          </figure>
+          <figure><img src="images/project3.png" alt="">
+            <figcaption>Event Poster</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="connect" class="section">
+        <h2>Want to see your idea in color?</h2>
+        <p style="color:var(--muted);max-width:740px;">Share a brief idea and I’ll sketch a quick visual direction. This
+          form is for presentation only — no backend connected.</p>
+        <div class="contact-card">
+          <form class="contact-form" onsubmit="return false;">
+            <input class="input" type="text" placeholder="Your name" required>
+            <input class="input" type="email" placeholder="Email" required>
+            <textarea class="input" placeholder="Tell me about the idea..."></textarea>
+            <div style="display:flex;justify-content:center;margin-top:8px;"><button class="cta">Share Your
+                Vision</button></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer style="margin-top:48px;">
+      <div style="text-align:center;color:var(--muted);">Art in motion — welcome to DesignVerse by Ali Saeed</div>
+    </footer>
+  </div>
+  <div class="floating-toggle" onclick="toggleAliTheme()" role="button" aria-label="Toggle dark mode">🌙</div>
+  <script src="script.js"></script>
+</body>
+</html>
